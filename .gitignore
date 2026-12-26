@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.mp4
+*.mkv
+render_work/
+_workers/
+reference/
+venv*/
+.DS_Store
+!assets/audio/*.wav
+!assets/audio/sfx/*.wav

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "p01",
+    "section": "hook",
+    "pause_after": 0.22,
+    "text": "Baghdad, November nineteen ninety-five. A Republican Guard general stands before Saddam Hussein and a room of senior officers, trying to tell the truth about the Gulf War. His name is Raad al-Hamdani. He argues heavy armor failed in nineteen ninety-one. Iraq must switch to light guerrilla units. Saddam cuts him off. He singles Hamdani out as a mental hostage of American thinking.",
+    "visual_cues": [
+      "DATE STAMP: BAGHDAD — NOVEMBER 1995",
+      "CHYRON: LT. GEN. RAAD AL-HAMDANI | REPUBLICAN GUARD",
+      "PULL QUOTE: \"A MENTAL HOSTAGE OF AMERICAN THINKING\" — IDA P-4217 (2008)"
+    ]
+  },
+  {
+    "id": "p02",
+    "section": "hook",
+    "pause_after": 0.22,
+    "text": "Saddam points around the hall. If Hamdani were right, he says, all these officers would be dead. Since they are alive, Iraq won. Two days later, Iraq's Air Force must deliver a study warning its fleet will be finished by late nineteen ninety-six. After watching Hamdani get silenced, the airmen rewrite their report overnight. They tell Saddam their capability will grow instead.",
+    "visual_cues": [
+      "QUOTE CARD: \"IF HAMDANI IS RIGHT, ALL THESE OFFICERS WOULD BE DEAD\"",
+      "TIMELINE STAMP: TWO DAYS LATER",
+      "REDACTION GRAPHIC: 1996 IRAQI AIR FORCE STUDY — [FINISHED] → [INCREASE CAPABILITY]"
+    ]
+  },
+  {
+    "id": "p03",
+    "section": "hook",
+    "pause_after": 3.6,
+    "text": "Keep one number in mind from that war Saddam called a victory. How many Iraqi troops surrendered in four days of ground combat? Eighty-six thousand, seven hundred forty-three. I went through the captured Baghdad transcripts, the officer interviews, and the post-war American audits. What happened inside a tent at Safwan, and why even Washington's own numbers did not add up, is stranger than the story you usually hear.",
+    "visual_cues": [
+      "STAT GUILLOTINE (RED): 86,743 IRAQI PRISONERS | 4 DAYS",
+      "SOURCE CHYRON: DOD FINAL REPORT TO CONGRESS (1992)",
+      "OPEN LOOP CARDS: THE TENT AT SAFWAN | WASHINGTON'S RECEIPTS",
+      "4S LOGO BUMPER: IRON ARCHIVE PRESENTS"
+    ]
+  },
+  {
+    "id": "p04",
+    "section": "cta1",
+    "pause_after": 0.45,
+    "text": "Before the first myth falls over, a word about this channel. This is the first film on Iron Archive, so the subscriber counter is sitting near zero, roughly where Iraqi radar coverage stood twenty minutes into the air war. The goal is one thousand subscribers. It takes two seconds, and it decides what gets filmed next. If you want primary records over victory speeches, press subscribe now.",
+    "visual_cues": [
+      "CTA GRAPHIC: ROAD TO 1,000 SUBSCRIBERS (PROGRESS BAR 0 → 1,000)",
+      "BADGE ANIMATION: JOIN IRON ARCHIVE | SUBSCRIBE"
+    ]
+  },
+  {
+    "id": "p05",
+    "section": "ch1",
+    "pause_after": 0.22,
+    "text": "Start with what both capitals saw in August nineteen ninety. When Iraqi armor rolled into Kuwait, Washington briefings called Saddam's military the fourth-largest army on earth. On paper, it looked formidable. Nearly one million men under arms. Eight hard years of war against Iran. Thousands of Soviet tanks, protected by a dense ring of French-built air defense radars around Baghdad.",
+    "visual_cues": [
+      "CHAPTER 01 CARD: THE ARMY ON PAPER (AUGUST 1990)",
+      "STAT OVERLAY: 4TH LARGEST ARMY IN THE WORLD | ~1,000,000 ON PAPER",
+      "SOURCE CHYRON: DOD CONDUCT OF THE PERSIAN GULF WAR (1992)"
+    ]
+  },
+  {
+    "id": "p06",
+    "section": "ch1",
+    "pause_after": 0.22,
+    "text": "Inside Baghdad, though, the regime was not betting on hardware. It was betting on American nerve. We know because Saddam taped his own meetings, and those recordings were captured in two thousand three. On an October nineteen ninety tape translated by the Institute for Defense Analyses, Foreign Minister Tariq Aziz tells Saddam that the president who brings corpses home at Christmas will be skinned alive in the United States.",
+    "visual_cues": [
+      "AUDIO WAVEFORM + TAPE STAMP: BAGHDAD TAPE — OCTOBER 1990",
+      "CHYRON: TARIQ AZIZ | IRAQI FOREIGN MINISTER",
+      "QUOTE CARD: \"SKINNED ALIVE IN THE US\" — IDA P-4548 (2010)"
+    ]
+  },
+  {
+    "id": "p07",
+    "section": "ch1",
+    "pause_after": 0.22,
+    "text": "Saddam weighs the odds that Washington will actually fight. His verdict? Fifty-fifty. He assumes eight years of trench fighting against Iran taught Iraq to absorb casualties an American democracy will never accept. That bet sat atop a deeper rot inside his own command. After nineteen eighty-eight, Saddam feared popular, competent generals far more than foreign armies.",
+    "visual_cues": [
+      "STAT STAMP (RED): SADDAM'S ODDS OF U.S. WAR: 50 / 50",
+      "ARCHIVE PHOTO: IRAN-IRAQ WAR TRENCH LINES (1980–1988)"
+    ]
+  },
+  {
+    "id": "p08",
+    "section": "ch1",
+    "pause_after": 0.45,
+    "text": "Promotions rewarded loyalty and clan ties over battlefield initiative. As General Hamdani later told American historians, Saddam throws out the clever men. Tariq Aziz even noted it was unhealthy to ask what happened to officers who disappeared. That left a corps commander named Major General Salah Aboud Mahmoud waiting on the Kuwait border. Remember his name. In two weeks, he is going to break.",
+    "visual_cues": [
+      "QUOTE CARD: \"SADDAM THROWS OUT THE CLEVER MEN\" — LT. GEN. RAAD AL-HAMDANI",
+      "CHYRON: MAJ. GEN. SALAH ABOUD MAHMOUD | IRAQI III CORPS",
+      "SOURCE CHYRON: SADDAM'S GENERALS (WOODS ET AL., 2011)"
+    ]
+  },
+  {
+    "id": "p09",
+    "section": "ch2",
+    "pause_after": 0.22,
+    "text": "January seventeenth, nineteen ninety-one. At two thirty-nine in the morning, twenty-one minutes before the main raid hits Baghdad, American Apache gunships sweep low across the sand and shatter two Iraqi early-warning radars. Minutes later, F-one-seventeen stealth jets strike central air defense bunkers and Baghdad's telecommunications tower. Live news feeds from the capital snap off in mid-sentence. The city goes dark.",
+    "visual_cues": [
+      "CHAPTER 02 CARD: THIRTY-NINE DAYS UNDER THE SKY (17 JANUARY 1991)",
+      "TIMESTAMP: 02:39 LOCAL | H-HOUR MINUS 21 MINUTES",
+      "ARCHIVE FOOTAGE: BAGHDAD NIGHT SKY TRACERS & F-117 TARGETING POD"
+    ]
+  },
+  {
+    "id": "p10",
+    "section": "ch2",
+    "pause_after": 0.22,
+    "text": "Iraq's French-built air defense grid was called Kari, Iraq spelled backward in French. Like the regime itself, it ran through Baghdad. Cut the cables to the center, and local missile batteries went blind. Coalition jets fired hundreds of anti-radiation missiles, forcing Iraqi radar operators to go dark or fire blind. Within ten days, coalition commanders declared air supremacy. Over one hundred Iraqi warplanes fled east to Iran.",
+    "visual_cues": [
+      "DIAGRAM OVERLAY: KARI INTEGRATED AIR DEFENSE NETWORK (FRENCH-BUILT)",
+      "DATE STAMP: 27 JANUARY 1991 — COALITION AIR SUPREMACY",
+      "STAT CARD: 100+ IRAQI AIRCRAFT FLED TO IRAN"
+    ]
+  },
+  {
+    "id": "p11",
+    "section": "ch2",
+    "pause_after": 0.22,
+    "text": "In the southern desert, Iraqi conscripts endured thirty-nine days under the sky. High-altitude B-fifty-two strikes hammered trenches day and night, paired with a second weapon from the Fourth Psychological Operations Group. Coalition planes dropped twenty-nine million surrender leaflets across Iraqi lines. Under Baghdad's orders, carrying one leaflet meant execution. Yet one Iraqi prisoner walked into an American camp holding three hundred forty-five.",
+    "visual_cues": [
+      "STAT OVERLAY: 39 DAYS OF BOMBING | 29,000,000 PSYOP LEAFLETS",
+      "DOCUMENT CARD: SAFE CONDUCT PASS (4TH PSYOP GROUP, 1994)",
+      "STAT GUILLOTINE (RED): POSSESSION = EXECUTION | ONE POW CARRIED 345"
+    ]
+  },
+  {
+    "id": "p12",
+    "section": "ch2",
+    "pause_after": 0.45,
+    "text": "I do not think ordinary Iraqi soldiers were cowards. Many had held trenches against Iran for eight years. What dissolved their units was total isolation. Supply trucks burned on the highways, water ran low, and crews could not see who was hitting them. Meanwhile, frightened field commanders sent rosy readiness cables back to Baghdad, because reporting collapse could cost your career or your life.",
+    "visual_cues": [
+      "ARCHIVE FOOTAGE: B-52 CARPET STRIKE & BURNING SUPPLY CONVOY",
+      "GRAPHIC CALLOUT: FIELD REALITY VS. BAGHDAD CABLES"
+    ]
+  },
+  {
+    "id": "p13",
+    "section": "ch3",
+    "pause_after": 0.22,
+    "text": "Late January brought Iraq's only ground offensive. On January twenty-seventh, Saddam met his corps commanders in Basra to force a ground fight before air strikes bled his army dry. Major General Salah Aboud Mahmoud promised him the Saudi border town of al-Khafji by January thirtieth. Two nights later, three Iraqi divisions, spearheaded by the Fifth Mechanized Division, pushed south across the border.",
+    "visual_cues": [
+      "CHAPTER 03 CARD: KHAFJI AND THE HUNDRED HOURS (29 JAN – 28 FEB 1991)",
+      "MAP OVERLAY: IRAQI 5TH MECHANIZED DIVISION THRUST INTO AL-KHAFJI",
+      "SOURCE CHYRON: U.S. MARINES IN BATTLE: AL-KHAFJI (WESTERMEYER)"
+    ]
+  },
+  {
+    "id": "p14",
+    "section": "ch3",
+    "pause_after": 0.22,
+    "text": "Coalition radar planes tracked the columns in the dark. Over three hundred fifty air sorties tore through the armor while Saudi, Qatari, and American Marines hit back on the ground. One reinforcing brigade collapsed so completely an Iraqi officer wrote the only thing left was its name. Salah Aboud radioed Baghdad begging to pull back. The mother of all battles, he warned, was killing her children.",
+    "visual_cues": [
+      "STAT OVERLAY: 350+ COALITION AIR SORTIES | 29 JAN – 1 FEB 1991",
+      "QUOTE CARD: \"THE ONLY THING THEY HAD LEFT WAS THEIR NAME\" — IDA P-4217",
+      "RADIO TRANSCRIPT: \"THE MOTHER IS KILLING HER CHILDREN\" — GEN. SALAH ABOUD"
+    ]
+  },
+  {
+    "id": "p15",
+    "section": "ch3",
+    "pause_after": 0.45,
+    "text": "Now watch what Saddam did. Days later, he told senior officers that Khafji defamed the enemy and was considered a success. Iraq even added Khafji to its War College curriculum. Then came February twenty-fourth. At Seventy-Three Easting, the Second Armored Cavalry Regiment smashed Iraq's elite Tawakalna Republican Guard Division in a sandstorm. One hundred hours after it started, the ground war ended. Eighty-six thousand, seven hundred forty-three prisoners.",
+    "visual_cues": [
+      "STAMP OVERLAY: AL-KHAFJI — \"CONSIDERED A SUCCESS\" | IRAQ WAR COLLEGE CURRICULUM",
+      "DATE STAMP: 26 FEBRUARY 1991 — BATTLE OF 73 EASTING",
+      "MATCHUP CARD: 2ND ACR VS. TAWAKALNA REPUBLICAN GUARD DIVISION",
+      "STAT GUILLOTINE (RED): 100 HOURS | 86,743 PRISONERS"
+    ]
+  },
+  {
+    "id": "p16",
+    "section": "cta2",
+    "pause_after": 0.45,
+    "text": "Pause on that hundred hours, because I want to ask you something. Tell me where you were in January nineteen ninety-one. If you watched the green night footage over Baghdad on a living room television, write your town and how old you were below. And if a relative deployed, in a tank, on a carrier, or in a supply truck, put their unit in the comments. I read these. Those names belong next to this story.",
+    "visual_cues": [
+      "CTA CARD: WHERE WERE YOU IN JANUARY 1991?",
+      "LIVE-TYPING MOCK COMMENT: \"Tulsa. I was 14. Dad: 1st Infantry Division\"",
+      "LOWER THIRD: TELL ME IN THE COMMENTS"
+    ]
+  },
+  {
+    "id": "p17",
+    "section": "ch4",
+    "pause_after": 0.22,
+    "text": "Three days after the ceasefire, we see what Iraqi generals actually knew. March third, nineteen ninety-one. An olive-drab tent stands on the runway at Safwan Airfield inside southern Iraq. Across a folding table sit General Norman Schwarzkopf and Saudi General Khalid bin Sultan. Facing them sit Iraq's Deputy Chief of Staff, Lieutenant General Sultan Hashim Ahmad, and Lieutenant General Salah Aboud Mahmoud, the commander from Khafji.",
+    "visual_cues": [
+      "CHAPTER 04 CARD: THE TENT AT SAFWAN (3 MARCH 1991)",
+      "ARCHIVE PHOTO: SAFWAN AIRFIELD CEASEFIRE TENT",
+      "CHYRON: LT. GEN. SULTAN HASHIM AHMAD & LT. GEN. SALAH ABOUD MAHMOUD"
+    ]
+  },
+  {
+    "id": "p18",
+    "section": "ch4",
+    "pause_after": 0.22,
+    "text": "Schwarzkopf spreads a coalition map across the table. Nearly one-fifth of Iraq is shaded under allied control. The Iraqi generals stare at the map in shock. They had no idea American divisions had driven that deep into their country. Baghdad guarded its own maps so closely that top commanders arrived at the ceasefire tent blind to where their own divisions had vanished.",
+    "visual_cues": [
+      "MAP GRAPHIC: ~20% OF SOUTHERN IRAQ UNDER COALITION CONTROL",
+      "CALLOUT STAMP: BAGHDAD KEPT ITS OWN GENERALS BLIND"
+    ]
+  },
+  {
+    "id": "p19",
+    "section": "ch4",
+    "pause_after": 0.22,
+    "text": "Then Schwarzkopf names the prisoner count. As of last night, he tells them, sixty thousand plus. The final Pentagon tally reached eighty-six thousand, seven hundred forty-three, with nearly sixty-four thousand captured by American troops alone. Again, the Iraqis are stunned. American officers noticed Sultan Hashim never even asked about his own prisoners until Schwarzkopf brought them up. His main worry was whether America planned to keep the land.",
+    "visual_cues": [
+      "QUOTE CARD: \"AS OF LAST NIGHT, 60,000 PLUS\" — GEN. SCHWARZKOPF",
+      "STAT COUNTER: 60,000+ (MARCH 3) → 86,743 FINAL TALLY (63,948 U.S.)",
+      "SOURCE CHYRON: DOD CONDUCT OF THE PERSIAN GULF WAR (1992)"
+    ]
+  },
+  {
+    "id": "p20",
+    "section": "ch4",
+    "pause_after": 0.45,
+    "text": "How could Iraq's deputy chief of staff learn his army's fate from an American map? Years later, an Iraqi air defense general summed up the entire system in one plain sentence. One lied to the other from the first lieutenant up, until it reached Saddam. He added one more line after that. Even Saddam Hussein was lying to himself.",
+    "visual_cues": [
+      "FULL-SCREEN QUOTE CARD: \"ONE LIED TO THE OTHER FROM THE FIRST LIEUTENANT UP, UNTIL IT REACHED SADDAM.\"",
+      "SUB-QUOTE: \"EVEN SADDAM HUSSEIN WAS LYING TO HIMSELF.\" — IRAQI AIR DEFENSE GENERAL"
+    ]
+  },
+  {
+    "id": "p21",
+    "section": "ch5",
+    "pause_after": 0.22,
+    "text": "Back to Baghdad. November nineteen ninety-five. Four years after Safwan, Iraqi officers gather to study what coalition airpower did to them. Here is the awkward part. Because Iraq's own reporting chain was built on fiction, the presenters are quoting their combat data straight from the Pentagon's public report, Conduct of the Persian Gulf War.",
+    "visual_cues": [
+      "CHAPTER 05 CARD: THE CONFERENCE OF 1995 (BAGHDAD — NOVEMBER 1995)",
+      "DOCUMENT OVERLAY: DOD REPORT — CONDUCT OF THE PERSIAN GULF WAR",
+      "SOURCE CHYRON: IRAQI PERSPECTIVES PROJECT PHASE II (IDA P-4217, 2008)"
+    ]
+  },
+  {
+    "id": "p22",
+    "section": "ch5",
+    "pause_after": 0.22,
+    "text": "Captured transcripts from the Institute for Defense Analyses catch Saddam interrupting mid-briefing. I do not see presented or used numbers, he says, except the number announced by the enemy. Where are our numbers? Then Saddam does his own arithmetic to prove America lied. Reading Apache figures, he claims their readiness rate was pathetic, barely one flight every two and a half days.",
+    "visual_cues": [
+      "TRANSCRIPT CARD: \"WHERE ARE OUR NUMBERS?\" — SADDAM HUSSEIN (NOV 1995)",
+      "GRAPHIC BREAKDOWN: SADDAM'S APACHE MATH (1 SORTIE / 2.5 DAYS)"
+    ]
+  },
+  {
+    "id": "p23",
+    "section": "ch5",
+    "pause_after": 0.22,
+    "text": "Next he insists American data implies one hundred twenty-eight thousand Hellfire missiles at a seventy-two percent hit rate, meaning roughly one hundred thousand hits. Did we have one hundred thousand hits on the front in a month and a half, he asks the silent hall. Why do you give the enemy a free advertisement? Then comes his final order. Correct the study.",
+    "visual_cues": [
+      "CHALKBOARD MATH GRAPHIC: 128,000 HELLFIRES × 72% ≈ 100,000 HITS (?)",
+      "QUOTE CARD (RED): \"WHY DO YOU GIVE THE ENEMY A FREE ADVERTISEMENT? CORRECT THE STUDY.\""
+    ]
+  },
+  {
+    "id": "p24",
+    "section": "ch5",
+    "pause_after": 0.45,
+    "text": "That was the room where Raad al-Hamdani was branded a mental hostage. Two days later, the Iraqi Air Force inverted its nineteen ninety-six study from collapse to growth. Baghdad did not just lose a desert war in nineteen ninety-one. In nineteen ninety-five, it outlawed learning why, locking in the exact illusions that met American divisions eight years later.",
+    "visual_cues": [
+      "CALLBACK GRAPHIC: HAMDANI SILENCED → 1996 AIR FORCE REPORT INVERTED",
+      "TIMELINE BRIDGE: 1991 → 1995 → 2003"
+    ]
+  },
+  {
+    "id": "p25",
+    "section": "cta3",
+    "pause_after": 0.45,
+    "text": "We are nearly at the end of this file. If you learned even one name today that you had never heard before, Raad al-Hamdani, Sultan Hashim, or what really happened inside that tent at Safwan, that is what the like button is for. Now let us open Washington's side of the ledger.",
+    "visual_cues": [
+      "SOFT CTA CARD: ONE NEW NAME TODAY? | THAT IS WHAT THE LIKE BUTTON IS FOR",
+      "NAMES FLASH: HAMDANI • SULTAN HASHIM • SAFWAN"
+    ]
+  },
+  {
+    "id": "p26",
+    "section": "ch6",
+    "pause_after": 0.22,
+    "text": "Because Baghdad was not the only capital working from inflated numbers. On February twenty-seventh, nineteen ninety-one, General Schwarzkopf stood before television cameras beside a chart showing six hundred twenty-three thousand Iraqi troops in theater against four hundred forty-three thousand coalition forces. Pointing to that board, he declared his troops had been outnumbered at least three to two.",
+    "visual_cues": [
+      "CHAPTER 06 CARD: THE RECEIPTS NOBODY EXPECTED (1993–1997 AUDITS)",
+      "ARCHIVE BRIEFING CHART: 623,000 IRAQIS VS. 443,000 COALITION (27 FEB 1991)",
+      "SOURCE CHYRON: JOHN MUELLER, THE PERFECT ENEMY (1995)"
+    ]
+  },
+  {
+    "id": "p27",
+    "section": "ch6",
+    "pause_after": 0.22,
+    "text": "Two years later, the Air Force's Gulf War Air Power Survey and political scientist John Mueller audited the math. It was not flattering. Pre-war Iraqi divisions in Kuwait were chronically understrength. Instead of over half a million troops, actual Iraqi strength was closer to four hundred twenty thousand, dropping to roughly three hundred thirty-six thousand after desertions during the air war.",
+    "visual_cues": [
+      "AUDIT COMPARISON: BRIEFED 623,000 / 540,000 → GWAPS 420,000 → 336,000 PRE-GROUND WAR",
+      "SOURCE CHYRON: GULF WAR AIR POWER SURVEY (GWAPS, 1993)"
+    ]
+  },
+  {
+    "id": "p28",
+    "section": "ch6",
+    "pause_after": 0.22,
+    "text": "Then came the nineteen ninety-seven General Accounting Office audit of the air campaign. For all the laser-guided crosshairs replayed on television, auditors confirmed ninety-two percent of the bombs dropped in Desert Storm were ordinary, unguided munitions. Only eight percent were precision-guided, even though those smart weapons accounted for eighty-four percent of the total munitions cost.",
+    "visual_cues": [
+      "AUDIT STAMP: GAO/NSIAD-97-134 (JUNE 1997)",
+      "STAT SPLIT (RED/CREAM): 92% UNGUIDED BOMBS | 8% GUIDED (84% OF COST)"
+    ]
+  },
+  {
+    "id": "p29",
+    "section": "ch6",
+    "pause_after": 0.45,
+    "text": "Airpower still shattered Iraqi logistics, blinded Kari, and drained morale from conscript divisions already hungry and cut off. Both capitals simply misread their own receipts. Washington mistook a hollowed-out dictatorship for a peer military. Baghdad mistook regime survival for victory. America brought precision weapons. Baghdad brought a system that punished the truth.",
+    "visual_cues": [
+      "THESIS SPLIT CARD: WASHINGTON MISTOOK A HOLLOW ARMY | BAGHDAD MISTOOK SURVIVAL",
+      "EPIGRAM FULL-SCREEN: \"AMERICA BROUGHT PRECISION WEAPONS. BAGHDAD BROUGHT A SYSTEM THAT PUNISHED THE TRUTH.\""
+    ]
+  },
+  {
+    "id": "p30",
+    "section": "outro_cta4",
+    "pause_after": 0.45,
+    "text": "That is the file. If the file earned it, like the video and join the first thousand, because the next file is already open on my desk. Panama, nineteen eighty-nine. What Manuel Noriega's officers told the Americans after Operation Just Cause. Here is my question for the comments. What broke Iraq faster, American airpower, or Saddam's own yes-men? Pick a side and give me one reason. Even if your view is not positive, write it anyway.",
+    "visual_cues": [
+      "BADGE CTA: IRON ARCHIVE | SUBSCRIBE & LIKE",
+      "NEXT FILE CARD: PANAMA, 1989 — WHAT NORIEGA'S OFFICERS TOLD THE AMERICANS",
+      "DEBATE SLATE (16S END SCREEN): AMERICAN AIRPOWER — OR SADDAM'S YES-MEN?"
+    ]
+  }
+]
