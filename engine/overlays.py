@@ -215,8 +215,10 @@ class OverlayRenderer:
         self.badge_end = raw_badge.resize((172, 172), Image.Resampling.LANCZOS)
         self.badge_avatar = raw_badge.resize((88, 88), Image.Resampling.LANCZOS)
 
-        # Pre-baked watermark-only frame bytes for instant zero-cost empty frames
-        wm_canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        # Pre-baked watermark-only & empty transparent frame bytes for instant zero-cost frames
+        empty_canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        self.empty_bytes = empty_canvas.tobytes()
+        wm_canvas = empty_canvas.copy()
         wm_canvas.alpha_composite(self.watermark, (W - 160, 32))
         self.watermark_only_bytes = wm_canvas.tobytes()
 
@@ -227,10 +229,8 @@ class OverlayRenderer:
     def _overlay_state_key(self, idx: int, ov: Dict[str, Any], lt: float, dur: float, t: float) -> Tuple:
         """Return a hashable state key; identical keys produce byte-identical frames."""
         otype = ov["type"]
-        # Continuously animated drifting/cursor/typing cards always depend on exact frame time
         if otype in ("sub_cta_card", "end_screen", "logo_bumper", "comment_cta_card"):
             return (idx, round(t, 4))
-        # Fades at start/end animate; static middle hold is byte-identical!
         if otype == "provenance_tag":
             if lt > 0.22 and (dur - lt) > 0.22:
                 return (idx, "hold")
@@ -286,8 +286,8 @@ class OverlayRenderer:
                 active.append((ov, lt, dur))
                 keys.append(self._overlay_state_key(idx, ov, lt, dur, t))
 
-        if not active and show_watermark:
-            return self.watermark_only_bytes
+        if not active:
+            return self.watermark_only_bytes if show_watermark else self.empty_bytes
 
         state_key = (tuple(keys), show_watermark)
         if state_key == self._last_key and self._last_bytes is not None:

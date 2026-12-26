@@ -233,7 +233,7 @@ def _xfade_group(paths: List[str], durs: List[float], xf_durs: List[float], xf_t
     cmd += [
         "-filter_complex", ";".join(fc_parts),
         "-map", "[vout]",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", out_mp4
+        "-c:v", "libx264", "-preset", "ultrafast", "-crf", "16", "-pix_fmt", "yuv420p", out_mp4
     ]
     run_cmd(cmd, f"xfade group -> {os.path.basename(out_mp4)}")
 
@@ -256,14 +256,14 @@ def _prep_single_shot(args: Tuple) -> Tuple[int, str, float]:
             f"d={frames}:s={W}x{H}:fps={fps},{grade_vf}"
         )
         run_cmd(["ffmpeg", "-y", "-loop", "1", "-i", src, "-vf", vf, "-t", f"{req_dur:.3f}",
-                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", out_sh], f"prep img {i}")
+                 "-c:v", "libx264", "-preset", "ultrafast", "-crf", "16", "-pix_fmt", "yuv420p", out_sh], f"prep img {i}")
     else:
         trim_s = float(sh.get("trim_start", 0.0))
         vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={fps},setpts=PTS-STARTPTS,{grade_vf}"
         run_cmd([
             "ffmpeg", "-y", "-stream_loop", "-1", "-ss", f"{trim_s:.3f}", "-i", src,
             "-t", f"{req_dur:.3f}", "-an", "-vf", vf,
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", out_sh
+            "-c:v", "libx264", "-preset", "ultrafast", "-crf", "16", "-pix_fmt", "yuv420p", out_sh
         ], f"prep clip {i}")
     return i, out_sh, req_dur
 
@@ -298,7 +298,6 @@ def build_base_video(ep: Dict[str, Any], total_dur: float, work_dir: str, worker
     xf_durs = [float(shots[i].get("transition_dur", 0.24)) for i in range(1, len(shots))]
     xf_types = ["fadeblack" if shots[i].get("transition") == "fade_black" else "fade" for i in range(1, len(shots))]
 
-    # Hierarchical batch xfade (batches of 12 -> join batches) so FFmpeg stays fast & low-RAM
     batch_size = 12
     cur_paths, cur_durs, cur_xfs, cur_types = prep_paths, shot_durs, xf_durs, xf_types
     level = 0
@@ -311,7 +310,8 @@ def build_base_video(ep: Dict[str, Any], total_dur: float, work_dir: str, worker
             bx = cur_xfs[start:end - 1]
             bt = cur_types[start:end - 1]
             out_b = os.path.join(work_dir, f"batch_L{level}_{b_idx:02d}.mp4")
-            _xfade_group(bp, bd, bx, bt, out_b, fps)
+            if not (os.path.exists(out_b) and os.path.getsize(out_b) > 200_000):
+                _xfade_group(bp, bd, bx, bt, out_b, fps)
             eff_dur = sum(bd) - sum(bx)
             next_paths.append(out_b)
             next_durs.append(eff_dur)
@@ -329,39 +329,56 @@ def build_base_video(ep: Dict[str, Any], total_dur: float, work_dir: str, worker
 
 _WORKER_RENDERER = None
 _WORKER_OVERLAYS = None
+_WORKER_SHOW_WM = True
 
 
-def _init_worker(badge_path: str, channel_name: str, overlays: List[Dict[str, Any]]):
-    global _WORKER_RENDERER, _WORKER_OVERLAYS
+def _init_worker(badge_path: str, channel_name: str, overlays: List[Dict[str, Any]], show_watermark: bool = True):
+    global _WORKER_RENDERER, _WORKER_OVERLAYS, _WORKER_SHOW_WM
     _WORKER_RENDERER = OverlayRenderer(badge_path, channel_name=channel_name)
     _WORKER_OVERLAYS = overlays
+    _WORKER_SHOW_WM = show_watermark
 
 
 def _render_chunk(frame_times: List[float]) -> List[bytes]:
-    return [_WORKER_RENDERER.render_frame_bytes(t, _WORKER_OVERLAYS, show_watermark=True) for t in frame_times]
+    return [_WORKER_RENDERER.render_frame_bytes(t, _WORKER_OVERLAYS, show_watermark=_WORKER_SHOW_WM) for t in frame_times]
 
 
-def composite_final(ep: Dict[str, Any], base_mp4: str, master_wav: str, total_dur: float, out_mp4: str, workers: int = 4):
+def composite_final(ep: Dict[str, Any], base_mp4: str, master_wav: str, total_dur: float, out_mp4: str, workers: int = 4, time_range: Tuple[float, float] = None, show_watermark: bool = True):
     """Stream frame-cached 1080p RGBA overlays in parallel chunks directly into FFmpeg composite."""
     fps = int(ep.get("fps", 30))
-    total_frames = int(math.ceil(total_dur * fps))
-    # Contiguous chunks of 30 frames per worker so per-worker static-hold frame cache hits at ~80%!
+    t_start = 0.0 if time_range is None else float(time_range[0])
+    t_end = total_dur if time_range is None else min(total_dur, float(time_range[1]))
+    f_start = int(round(t_start * fps))
+    f_end = int(round(t_end * fps))
+    total_frames = max(1, f_end - f_start)
     chunk_sz = 30
-    chunks = [[(f / fps) for f in range(s, min(total_frames, s + chunk_sz))] for s in range(0, total_frames, chunk_sz)]
+    chunks = [[(f / fps) for f in range(s, min(f_end, s + chunk_sz))] for s in range(f_start, f_end, chunk_sz)]
 
-    cmd = [
-        "ffmpeg", "-y",
-        "-i", base_mp4,
-        "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(fps), "-i", "pipe:0",
-        "-i", master_wav,
-        "-filter_complex", "[0:v][1:v]overlay=0:0:shortest=1,format=yuv420p[v]",
-        "-map", "[v]", "-map", "2:a",
-        "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-b:a", "192k", "-ar", str(SR),
-        "-movflags", "+faststart",
-        "-shortest",
-        out_mp4,
-    ]
+    if time_range is not None:
+        seg_dur = total_frames / float(fps)
+        cmd = [
+            "ffmpeg", "-y",
+            "-ss", f"{t_start:.6f}", "-t", f"{seg_dur:.6f}", "-i", base_mp4,
+            "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(fps), "-i", "pipe:0",
+            "-filter_complex", "[0:v][1:v]overlay=0:0:shortest=1,format=yuv420p[v]",
+            "-map", "[v]", "-an",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+            out_mp4,
+        ]
+    else:
+        cmd = [
+            "ffmpeg", "-y",
+            "-i", base_mp4,
+            "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(fps), "-i", "pipe:0",
+            "-i", master_wav,
+            "-filter_complex", "[0:v][1:v]overlay=0:0:shortest=1,format=yuv420p[v]",
+            "-map", "[v]", "-map", "2:a",
+            "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "192k", "-ar", str(SR),
+            "-movflags", "+faststart",
+            "-shortest",
+            out_mp4,
+        ]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
     t0 = time.time()
     written = 0
@@ -369,7 +386,7 @@ def composite_final(ep: Dict[str, Any], base_mp4: str, master_wav: str, total_du
         with ProcessPoolExecutor(
             max_workers=workers,
             initializer=_init_worker,
-            initargs=(ep["badge_path"], ep.get("channel_name", "IRON ARCHIVE"), ep["overlays"]),
+            initargs=(ep["badge_path"], ep.get("channel_name", "IRON ARCHIVE"), ep["overlays"], show_watermark),
         ) as ex:
             for raw_list in ex.map(_render_chunk, chunks):
                 for raw_bytes in raw_list:
@@ -397,7 +414,6 @@ def run_qa(out_mp4: str, qa_dir: str):
     pe = run_cmd(["ffmpeg", "-i", out_mp4, "-af", "ebur128=peak=true", "-f", "null", "-"], "ebur128 qa")
     eb_tail = "\n".join(pe.stderr.splitlines()[-12:])
 
-    # Adaptive contact sheet (36 evenly spaced frames across entire film)
     step = max(1.0, vdur / 36.0)
     sheet_path = os.path.join(qa_dir, "qa_contact_sheet.jpg")
     vf = (
@@ -430,6 +446,9 @@ def main():
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--reuse-base", action="store_true")
     ap.add_argument("--audio-only", action="store_true")
+    ap.add_argument("--base-only", action="store_true")
+    ap.add_argument("--no-watermark", action="store_true", help="Remove top-right corner channel badge watermark")
+    ap.add_argument("--time-range", default="", help="Optional start:end in seconds for chunked long-form rendering")
     args = ap.parse_args()
 
     os.makedirs(args.work_dir, exist_ok=True)
@@ -455,9 +474,22 @@ def main():
 
         print("[2/4] Grading archival shots & building hierarchical xfade base track...", flush=True)
         base_mp4 = build_base_video(ep, total_dur, args.work_dir, workers=args.workers)
+        if args.base_only:
+            print(f"BASE READY -> {base_mp4} + {master_wav}")
+            return
 
-    print("[3/4] Compositing frame-cached 1080p animated motion-graphics overlays...", flush=True)
-    composite_final(ep, base_mp4, master_wav, total_dur, args.out, workers=args.workers)
+    show_wm = not args.no_watermark
+    tr = None
+    if args.time_range:
+        s_str, e_str = args.time_range.split(":")
+        tr = (float(s_str), float(e_str))
+        print(f"[3/4] Compositing segment {tr[0]:.2f}s -> {tr[1]:.2f}s (watermark={show_wm}) -> {args.out}", flush=True)
+        composite_final(ep, base_mp4, master_wav, total_dur, args.out, workers=args.workers, time_range=tr, show_watermark=show_wm)
+        print(f"SEGMENT READY -> {args.out}")
+        return
+
+    print(f"[3/4] Compositing frame-cached 1080p overlays (watermark={show_wm})...", flush=True)
+    composite_final(ep, base_mp4, master_wav, total_dur, args.out, workers=args.workers, show_watermark=show_wm)
 
     print("[4/4] Running automated visual & audio QA...", flush=True)
     run_qa(args.out, os.path.join(args.work_dir, "qa"))
