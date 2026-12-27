@@ -362,7 +362,7 @@ def composite_final(ep: Dict[str, Any], base_mp4: str, master_wav: str, total_du
             "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(fps), "-i", "pipe:0",
             "-filter_complex", "[0:v][1:v]overlay=0:0:shortest=1,format=yuv420p[v]",
             "-map", "[v]", "-an",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+            "-c:v", "libx264", "-preset", "fast", "-crf", "23", "-maxrate", "2500k", "-bufsize", "5000k", "-pix_fmt", "yuv420p",
             out_mp4,
         ]
     else:
@@ -373,8 +373,8 @@ def composite_final(ep: Dict[str, Any], base_mp4: str, master_wav: str, total_du
             "-i", master_wav,
             "-filter_complex", "[0:v][1:v]overlay=0:0:shortest=1,format=yuv420p[v]",
             "-map", "[v]", "-map", "2:a",
-            "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "192k", "-ar", str(SR),
+            "-c:v", "libx264", "-preset", "fast", "-crf", "23", "-maxrate", "2500k", "-bufsize", "5000k", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "128k", "-ar", str(SR),
             "-movflags", "+faststart",
             "-shortest",
             out_mp4,
@@ -386,7 +386,7 @@ def composite_final(ep: Dict[str, Any], base_mp4: str, master_wav: str, total_du
         with ProcessPoolExecutor(
             max_workers=workers,
             initializer=_init_worker,
-            initargs=(ep["badge_path"], ep.get("channel_name", "IRON ARCHIVE"), ep["overlays"], show_watermark),
+            initargs=(ep["badge_path"], ep.get("channel_name", "IRON DOSSIER"), ep["overlays"], show_watermark),
         ) as ex:
             for raw_list in ex.map(_render_chunk, chunks):
                 for raw_bytes in raw_list:

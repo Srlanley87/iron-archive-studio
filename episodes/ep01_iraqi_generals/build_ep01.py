@@ -472,8 +472,8 @@ def main():
 
     episode = {
         "title": "What Iraqi Generals REALLY Told Americans About 1991",
-        "channel_name": "IRON ARCHIVE",
-        "badge_path": "/home/antigravity/doc-studio/assets/iron_archive_badge.png",
+        "channel_name": "IRON DOSSIER",
+        "badge_path": "/home/antigravity/doc-studio/assets/iron_dossier_badge.png",
         "fps": 30,
         "width": 1920,
         "height": 1080,

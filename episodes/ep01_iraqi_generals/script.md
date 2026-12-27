@@ -1,6 +1,6 @@
 # EPISODE #01 — PRODUCTION SCRIPT
 ## *"What Iraqi Generals REALLY Told Americans About 1991"*
-**Channel:** Iron Archive (*The Other Side's File*)  
+**Channel:** Iron Dossier (*The Other Side's File*)  
 **Format:** 1080p Archival Counter-Perspective Documentary (1975–2003 Post-Vietnam Era)  
 **Spoken Word Count:** **1,877 words** across **30 cohesive narration paragraphs** (`p01`–`p30`, 52–76 words each)  
 **Target Pacing:** 162–168 WPM narrative body · 172–176 WPM Cold Open · 186–202 WPM CTAs  
@@ -56,7 +56,7 @@ Keep one number in mind from that war Saddam called a victory. How many Iraqi tr
 ---
 
 ### LOGO BUMPER (`1:10 – 1:14` | 4.0 seconds)
-> **[VISUAL / AUDIO]** `IRON ARCHIVE` circular military patch badge fades in over dark slate parchment with low brass/percussion hit (`3.60s` pause gap).
+> **[VISUAL / AUDIO]** `IRON DOSSIER` circular military patch badge fades in over dark slate parchment with low brass/percussion hit (`3.60s` pause gap).
 
 ---
 
@@ -64,9 +64,9 @@ Keep one number in mind from that war Saddam called a victory. How many Iraqi tr
 
 #### `[p04]` — Road to 1,000 (`pause_after: 0.45s`)
 > **[VISUAL CUES]**
-> - *Graphic:* Animated progress bar `ROAD TO 1,000 SUBSCRIBERS (0 → 1,000)` beside Iron Archive patch badge + subtle `SUBSCRIBE` stamp.
+> - *Graphic:* Animated progress bar `ROAD TO 1,000 SUBSCRIBERS (0 → 1,000)` beside Iron Dossier patch badge + subtle `SUBSCRIBE` stamp.
 
-Before the first myth falls over, a word about this channel. This is the first film on Iron Archive, so the subscriber counter is sitting near zero, roughly where Iraqi radar coverage stood twenty minutes into the air war. The goal is one thousand subscribers. It takes two seconds, and it decides what gets filmed next. If you want primary records over victory speeches, press subscribe now.
+Before the first myth falls over, a word about this channel. This is the first film on Iron Dossier, so the subscriber counter is sitting near zero, roughly where Iraqi radar coverage stood twenty minutes into the air war. The goal is one thousand subscribers. It takes two seconds, and it decides what gets filmed next. If you want primary records over victory speeches, press subscribe now.
 
 ---
 
@@ -300,7 +300,7 @@ Airpower still shattered Iraqi logistics, blinded Kari, and drained morale from 
 
 #### `[p30]` — Sign-Off, Next File Tease & Binary Debate (`pause_after: 0.45s`)
 > **[VISUAL CUES]**
-> - *Badge Animation:* `IRON ARCHIVE — JOIN THE FIRST 1,000`
+> - *Badge Animation:* `IRON DOSSIER — JOIN THE FIRST 1,000`
 > - *Next File Card:* `NEXT FILE: PANAMA, 1989 — WHAT NORIEGA'S OFFICERS TOLD THE AMERICANS`
 > - *16s End-Screen Debate Slate (`11:42 – 11:58`):* `AMERICAN AIRPOWER — OR SADDAM'S YES-MEN?` with ambient low drone and YouTube end-screen element slots.
 

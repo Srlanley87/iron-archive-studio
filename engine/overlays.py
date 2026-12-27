@@ -202,7 +202,7 @@ def draw_mouse_cursor(draw: ImageDraw.ImageDraw, x: float, y: float, scale: floa
 
 
 class OverlayRenderer:
-    def __init__(self, badge_path: str, channel_name: str = "IRON ARCHIVE"):
+    def __init__(self, badge_path: str, channel_name: str = "IRON DOSSIER"):
         self.channel_name = channel_name
         raw_badge = Image.open(badge_path).convert("RGBA")
         self.watermark = raw_badge.resize((124, 124), Image.Resampling.LANCZOS)

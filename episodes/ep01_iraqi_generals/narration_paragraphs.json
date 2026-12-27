@@ -30,17 +30,17 @@
       "STAT GUILLOTINE (RED): 86,743 IRAQI PRISONERS | 4 DAYS",
       "SOURCE CHYRON: DOD FINAL REPORT TO CONGRESS (1992)",
       "OPEN LOOP CARDS: THE TENT AT SAFWAN | WASHINGTON'S RECEIPTS",
-      "4S LOGO BUMPER: IRON ARCHIVE PRESENTS"
+      "4S LOGO BUMPER: IRON DOSSIER PRESENTS"
     ]
   },
   {
     "id": "p04",
     "section": "cta1",
     "pause_after": 0.45,
-    "text": "Before the first myth falls over, a word about this channel. This is the first film on Iron Archive, so the subscriber counter is sitting near zero, roughly where Iraqi radar coverage stood twenty minutes into the air war. The goal is one thousand subscribers. It takes two seconds, and it decides what gets filmed next. If you want primary records over victory speeches, press subscribe now.",
+    "text": "Before the first myth falls over, a word about this channel. This is the first film on Iron Dossier, so the subscriber counter is sitting near zero, roughly where Iraqi radar coverage stood twenty minutes into the air war. The goal is one thousand subscribers. It takes two seconds, and it decides what gets filmed next. If you want primary records over victory speeches, press subscribe now.",
     "visual_cues": [
       "CTA GRAPHIC: ROAD TO 1,000 SUBSCRIBERS (PROGRESS BAR 0 → 1,000)",
-      "BADGE ANIMATION: JOIN IRON ARCHIVE | SUBSCRIBE"
+      "BADGE ANIMATION: JOIN IRON DOSSIER | SUBSCRIBE"
     ]
   },
   {
@@ -314,7 +314,7 @@
     "pause_after": 0.45,
     "text": "That is the file. If the file earned it, like the video and join the first thousand, because the next file is already open on my desk. Panama, nineteen eighty-nine. What Manuel Noriega's officers told the Americans after Operation Just Cause. Here is my question for the comments. What broke Iraq faster, American airpower, or Saddam's own yes-men? Pick a side and give me one reason. Even if your view is not positive, write it anyway.",
     "visual_cues": [
-      "BADGE CTA: IRON ARCHIVE | SUBSCRIBE & LIKE",
+      "BADGE CTA: IRON DOSSIER | SUBSCRIBE & LIKE",
       "NEXT FILE CARD: PANAMA, 1989 — WHAT NORIEGA'S OFFICERS TOLD THE AMERICANS",
       "DEBATE SLATE (16S END SCREEN): AMERICAN AIRPOWER — OR SADDAM'S YES-MEN?"
     ]

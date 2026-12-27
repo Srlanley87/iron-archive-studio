@@ -1,6 +1,6 @@
-# Iron Archive Studio — Post-Vietnam Military History Documentary Engine
+# Iron Dossier Studio — Post-Vietnam Military History Documentary Engine
 
-An open-source, AI-agent-ready documentary production studio and reusable Agent Skill (`iron-archive-doc`) built to produce 1080p YouTube military history documentaries in the **Post-Vietnam Declassified Counter-Perspective** niche (*1975–2003 U.S. conflicts told through adversary records, captured tapes, RAND/IDA studies, and post-war GAO audits*).
+An open-source, AI-agent-ready documentary production studio and reusable Agent Skill (`iron-archive-doc`) built for **Iron Dossier** to produce 1080p YouTube military history documentaries in the **Post-Vietnam Declassified Counter-Perspective** niche (*1975–2003 U.S. conflicts told through adversary records, captured tapes, RAND/IDA studies, and post-war GAO audits*).
 
 ## Agent Skill Discovery
 This repository ships the complete reusable skill in all standard agent locations:
@@ -10,21 +10,21 @@ This repository ships the complete reusable skill in all standard agent location
 
 ## Quick Start
 ```bash
-# 1. Generate a custom channel patch badge
-python engine/badge.py
-
-# 2. Clone narrator voice across cohesive spoken paragraphs (Qwen3-TTS local)
+# 1. Clone narrator voice across cohesive spoken paragraphs (Qwen3-TTS local)
 python scripts/qwen_clone_parallel.py \
   --ref-audio path/to/ref_flow_10s.wav \
   --ref-text "Exact transcript of the 8-10s reference clip." \
   --segments-json episodes/ep01_iraqi_generals/narration_paragraphs.json \
   --out-dir episodes/ep01_iraqi_generals/vo
 
-# 3. Render 1080p 30fps broadcast-mastered (-14 LUFS) documentary MP4 + QA sheet
+# 2. Render 1080p 30fps broadcast-mastered (-14 LUFS, compressed, --no-watermark) MP4 + QA sheet
 python engine/composer.py \
   --episode episodes/ep01_iraqi_generals/episode.json \
   --out episodes/ep01_iraqi_generals/final_1080p.mp4 \
-  --workers 4
+  --workers 4 --no-watermark
+
+# 3. Composite Browse/Suggested 1280x720 A/B thumbnails
+python engine/thumbnail.py --help
 ```
 
 ## Included Documentation
